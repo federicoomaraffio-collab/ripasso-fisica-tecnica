@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ripasso Fisica Tecnica</title>
+  <meta name="description" content="Ripasso per l'esame di Fisica Tecnica e Impianti: teoria, esercizi svolti, facsimili, quiz e flashcard.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌡️</text></svg>">
+  <!-- KaTeX: disegna le formule scritte in LaTeX -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="logo" href="#/">🌡️ <span>Ripasso <b>Fisica Tecnica</b></span></a>
+    <nav>
+      <a href="#/progressi" class="btn piccolo">📊 I miei progressi</a>
+      <button id="tema" class="btn piccolo" title="Tema chiaro/scuro" aria-label="Cambia tema">🌓</button>
+    </nav>
+  </header>
+
+  <main id="app"><p class="tenue">Caricamento…</p></main>
+
+  <footer class="piede">
+    Materiale di ripasso non ufficiale, costruito dagli appunti e dalle esercitazioni del corso di Fisica Tecnica e Impianti.
+    Se trovi un errore, segnalalo a chi ti ha mandato il link.
+  </footer>
+
+  <!-- Ordine importante: prima le funzioni di supporto, poi i contenuti, poi il sito -->
+  <script src="js/util.js"></script>
+  <script src="data/argomenti.js"></script>
+  <script src="data/concetti.js"></script>
+  <script src="data/normativa.js"></script>
+  <script src="data/termodinamica.js"></script>
+  <script src="data/trasmissione.js"></script>
+  <script src="data/involucro.js"></script>
+  <script src="data/bilancio.js"></script>
+  <script src="data/psicrometria.js"></script>
+  <script src="data/benessere.js"></script>
+  <script src="data/fer.js"></script>
+  <script src="data/impianti.js"></script>
+  <script src="data/illuminotecnica.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
