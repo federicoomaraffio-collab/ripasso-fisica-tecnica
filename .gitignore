@@ -1,1 +1,5 @@
 materiale/
+
+# Biologia: slide e appunti restano solo sul PC
+biologia/*.pdf
+biologia/*.docx
